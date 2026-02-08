@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f4f6f8;
+}
+
+.layout {
+  display: flex;
+}
+
+.sidebar {
+  width: 220px;
+  background: #0b3c5d;
+  color: white;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.sidebar a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  margin: 15px 0;
+}
+
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+.topbar {
+  background: white;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  flex: 1;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.prescription-card {
+  background: white;
+  padding: 25px;
+  margin-top: 25px;
+  border-radius: 10px;
+  border: 2px solid #0b3c5d;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.prescription-header {
+  text-align: center;
+  color: #0b3c5d;
+}
+
+.prescription-header h2 {
+  margin: 0;
+}
+
+.prescription-info {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.prescription-body {
+  margin-top: 20px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.prescription-footer {
+  margin-top: 20px;
+  font-size: 14px;
+}
